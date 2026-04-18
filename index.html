@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/x-icon" href="nobgcyi.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLT Youth Impact</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+:root {
+  --navy: #0D0A2B;
+  --orange: #F15A24;
+  --bg: #F2F2F2;
+  --soft-peach: #FFF6F2;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--navy);
+  background: var(--bg);
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.6);
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  width: 42px;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 14px;
+}
+
+/* DONATE BUTTON */
+.nav-donate {
+  margin-left: 25px;
+  padding: 10px 18px;
+  border-radius: 20px;
+  background: var(--orange);
+  color: white;
+  font-weight: 500;
+}
+
+/* SECTIONS */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 20px;
+  text-align: center;
+  background: var(--bg);
+}
+
+.section:nth-of-type(even):not(.hero) {
+  background: var(--soft-peach);
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(180deg,#2a145a,#3A1C71,#C33764,#F15A24,#F7A76C);
+}
+
+/* GLASS PANEL */
+.hero-content {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+  padding: 60px 50px;
+  border-radius: 30px;
+  max-width: 800px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+}
+
+/* LOGO */
+.logo-wrap {
+  position: relative;
+  padding: 25px;
+  border-radius: 50%;
+}
+
+.logo-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.8), transparent 70%);
+  z-index: -1;
+}
+
+.hero img {
+  width: 160px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+/* TEXT */
+.hero h1,
+.hero p {
+  color: white;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 { font-size: 64px; margin: 20px 0; }
+h2 { font-size: 48px; margin-bottom: 30px; }
+
+p {
+  max-width: 750px;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border-radius: 40px;
+  border: 2px solid currentColor;
+  text-decoration: none;
+  color: white;
+}
+
+.btn:hover {
+  background: white;
+  color: var(--navy);
+}
+
+/* CONTENT */
+.content {
+  max-width: 1000px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARDS */
+.card {
+  width: 300px;
+  padding: 40px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* FOOTER */
+.footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+  <div class="nav-left">
+    <img src="nobgcyi.png" class="nav-logo">
+    <strong> - Youth Impact</strong>
+  </div>
+
+  <div class="nav-links">
+    <a href="about.html">About</a>
+    <a href="https://forms.gle/meqbQ7w8RYdNwJzu8" class="nav-donate">Register for next event!</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="section hero">
+  <div class="hero-content">
+
+    <div class="logo-wrap">
+      <img src="nobgcyi.png">
+    </div>
+
+    <h1>CLT Youth Impact</h1>
+
+    <p>
+      CLT Youth Impact is a youth-led initiative dedicated to empowering the next generation 
+      of leaders in Charlotte through service, leadership, and community-driven action.
+    </p>
+
+    <a class="btn" href="https://forms.gle/meqbQ7w8RYdNwJzu8">Join Us For Our next Event! 5k Marathon - For more details contact us at - 317-666-0373</a>
+
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="section">
+  <div class="content">
+    <h2>Our Mission</h2>
+
+    <p>
+      Our mission is to inspire and empower youth to become leaders, innovators, and changemakers 
+      within their communities. Through hands-on experiences, service initiatives, and collaborative 
+      programs, we provide opportunities for young individuals to develop confidence, responsibility, 
+      and a strong sense of purpose.
+      <br><br>
+      By creating meaningful opportunities and fostering a culture of action, we aim to build a 
+      generation that leads with impact and drives lasting change in Charlotte and beyond.
+    </p>
+
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="section">
+  <div class="content">
+    <h2>Events</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>5K Fundraiser</h3>
+        <p>Join our annual 5K run to support youth programs and bring the community together for a day of fitness and fun. All proceeds go directly to empowering young leaders in Charlotte.</p>
+      </div>
+
+      <div class="card">
+        <h3>Community Cleanup</h3>
+        <p>Help us keep Charlotte beautiful! Participate in our community cleanup events where we work together to promote sustainability, environmental awareness, and pride in our city.</p>
+      </div>
+
+      <div class="card">
+        <h3>Upcoming Pickleball Tournament</h3>
+        <p>Get ready for an exciting pickleball tournament coming soon! Whether you're a seasoned player or just starting out, join us for friendly competition, team building, and fundraising to support our youth initiatives.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 CLT Youth Impact
+</div>
+
+</body>
+</html>

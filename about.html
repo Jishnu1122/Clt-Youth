@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/x-icon" href="nobgcyi.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | CLT Youth Impact</title>
+
+<style>
+:root {
+  --navy: #0D0A2B;
+  --orange: #F15A24;
+  --bg: #F2F2F2;
+  --soft-peach: #FFF6F2;
+  --soft-purple: #F4F1FF; /* NEW COLOR */
+}
+
+body {
+  margin: 0;
+  padding-top: 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--navy);
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.6);
+}
+
+.nav-logo { width: 42px; }
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.nav-donate {
+  margin-left: 25px;
+  padding: 10px 18px;
+  border-radius: 20px;
+  background: var(--orange);
+  color: white;
+}
+
+/* SECTIONS */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.alt { background: var(--soft-peach); }
+.alt2 { background: var(--soft-purple); } /* NEW SECTION COLOR */
+
+.content {
+  max-width: 1000px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(180deg,#2a145a,#3A1C71,#C33764,#F15A24,#F7A76C);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 64px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.hero-decoration {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.star {
+  font-size: 30px;
+  margin: 0 10px;
+  animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.3s;
+  margin-top: 20px;
+}
+
+.hero-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* TEXT */
+h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* FOUNDERS */
+.founder {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-top: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: left;
+}
+
+.founder.reverse {
+  flex-direction: row-reverse;
+}
+
+.founder img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.founder-text {
+  max-width: 500px;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+  <img src="nobgcyi.png" class="nav-logo">
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="https://forms.gle/meqbQ7w8RYdNwJzu8" class="nav-donate">Register for next event!</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="section hero">
+  <div class="content">
+    <h1>A Story of Two Friends</h1>
+    <p>Built by students. Driven by purpose. Focused on real impact.</p>
+    <p>CLT Youth Impact started as a simple idea between two friends who believed that young people should have more opportunities to lead and create change. Jishnu Chaudhari and Arnav Kherde, both passionate about their community, realized that instead of waiting for opportunities, they could build them themselves.</p>
+    <p>What began as conversations over coffee turned into a powerful vision: creating a platform where youth can step up, take initiative, and make a real difference in their community. Founded in 2026, this youth-led organization emerged from the shared belief that every young person has untapped potential to drive meaningful change.</p>
+    <div class="hero-decoration">
+      <span class="star">★</span>
+      <span class="star">★</span>
+      <span class="star">★</span>
+    </div>
+    <a href="#story" class="hero-btn">Meet the Founders</a>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="section">
+  <div class="content">
+    <h2>Meet The Founders</h2>
+    <p>
+      CLT Youth Impact started as a simple idea between two friends who believed that young people 
+      should have more opportunities to lead and create change.
+      <br><br>
+      Instead of waiting for opportunities, we decided to build them—creating a platform where youth 
+      can step up, take initiative, and make a real difference in their community.
+    </p>
+
+    <!-- FOUNDER 1 -->
+    <div class="founder">
+      <img src="founder1.jpg">
+      <div class="founder-text">
+        <h3>Jishnu Chaudhari</h3>
+        <p><strong>Founder</strong></p>
+        <p>
+          Passionate about leadership and community impact, Jishnu Chaudhari founded CLT Youth Impact with the vision of creating meaningful opportunities for youth. Focused on innovation, initiative, and real-world action, they believe that young people can drive powerful change when given the right platform.
+        </p>
+      </div>
+    </div>
+
+    <!-- FOUNDER 2 -->
+    <div class="founder reverse">
+      <img src="founder2.jpg">
+      <div class="founder-text">
+        <h3>Arnav Kherde</h3>
+        <p><strong>Founder</strong></p>
+        <p>
+          Driven by a strong sense of community and collaboration, Arnav Kherde helped build CLT Youth Impact from the ground up. With a focus on execution and organization, they play a key role in turning ideas into impactful initiatives that benefit others.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 🔥 NEW SECTION -->
+
+
+<!-- 🔥 IMPROVED VISION -->
+<section class="section alt">
+  <div class="content">
+    <h2>Our Vision</h2>
+
+    <p>
+      Our vision is to establish a future where youth are not merely participants in their communities, but proactive leaders who actively shape them. We aspire to cultivate a network of motivated individuals who are empowered to take initiative, address real-world challenges, and inspire others to do the same. By expanding our reach and forging robust partnerships, we endeavor to create enduring impact not only in Charlotte, but also in communities beyond. This is more than an organization—it’s a movement founded on action, leadership, and purpose.
+    </p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 CLT Youth Impact
+</div>
+
+</body>
+</html>
